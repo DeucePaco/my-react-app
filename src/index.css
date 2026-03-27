@@ -1,0 +1,240 @@
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color-scheme: light dark;
+  color: rgba(64, 23, 23, 0.87);
+  background-color: #242424;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+
+a {
+  font-weight: 500;
+  color: #646cff;
+  text-decoration: inherit;
+}
+a:hover {
+  color: #535bf2;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+h1 {
+  font-size: 3.2em;
+  line-height: 1.1;
+}
+
+button {
+  border-radius: 8px;
+  border: 1px solid transparent;
+  padding: 0.6em 1.2em;
+  font-size: 1em;
+  font-weight: 500;
+  font-family: inherit;
+  background-color: #1a1a1a;
+  cursor: pointer;
+  transition: border-color 0.25s;
+}
+button:hover {
+  border-color: #646cff;
+}
+button:focus,
+button:focus-visible {
+  outline: 4px auto -webkit-focus-ring-color;
+}
+
+@media (prefers-color-scheme: light) {
+  :root {
+    color: #213547;
+    background-color: #ffffff;
+  }
+  a:hover {
+    color: #747bff;
+  }
+  button {
+    background-color: #f9f9f9;
+  }
+}
+
+nav {
+  display: flex;
+  
+}
+
+.card {
+  border: 1px solid rgba(0, 0, 0, 0.384);
+  border-radius: 10px;
+  box-shadow: 5px 5px 5px rgba(0, 0, 0, 0.336);
+  padding: 20px;
+  margin: 10px;
+  text-align: center;
+  display: inline-block;
+}
+
+.card .card-img{
+  max-width: 35%;
+  height: auto;
+  border-radius: 79%;
+  margin-bottom: 10px;
+}
+
+.card .card-title{
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+  color: orange;
+}
+
+.card .card-text{
+  font-size: large;
+  font-family: Arial, Helvetica, sans-serif;
+  color: yellowgreen;
+}
+
+.student{
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 1.3em;
+  padding: 10px;
+  margin: 10px;
+  background-color: #f0f0f0;
+  border: 1px groove rgba(0, 0, 0, 0.384);
+  border-radius: 70px 0px 70px 50px;
+  box-shadow: 5px 5px 5px rgba(0, 0, 0, 0.336);
+  text-align: center;
+  display: inline-block;
+  align-items: center;
+  justify-content: center;
+}
+
+
+.counter-container {
+  text-align: center;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+
+}
+
+.display {
+  font-size: 6em;
+  margin: 10px;
+}
+
+
+/*ColorPicker*/
+
+
+
+
+/*ToDoList*/
+/*
+body{
+  background-color: rgba(0,  0, 0, 0.644);
+}
+.to-do-list{
+  font-family: Arial, Helvetica, sans-serif;
+  text-align: center;
+  margin-top: 100px;
+}
+
+h1{
+  font-size: 4rem;
+  color: white;
+}
+
+button{
+  font-size: 1.8rem;
+  font-weight: bold;
+  padding: 10px 20px;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.5s ease;
+}
+
+.add-button{
+  background-color: green;
+
+}
+.add-button:hover{
+  background-color: rgb(4, 204, 4);
+}
+.delete-button{
+  background-color: red;
+  margin: 0 5px 0 5px;
+}
+.delete-button:hover{
+  background-color: rgb(179, 6, 6);
+}
+
+.move-button{
+  background-color: blue;
+  margin: 0 5px 0 5px;
+}
+.move-button:hover{
+  background-color: rgb(4, 4, 155);
+}
+
+input[type='text']{
+  font-size: 1.6rem;
+  padding: 10px;
+  border: 2px solid gray;
+  border-radius: 5px;
+}
+
+ol{
+  padding: 0;
+}
+
+li{
+  font-size: 2em;
+  font-weight: bold;
+  padding: 15px;
+  background-color: aliceblue;
+  margin-bottom: 10px;
+  border: 3px solid gray;
+  border-radius: 5px;
+  display: flex;
+  align-items: center;
+}
+
+.text{
+  flex: 1;
+}
+  */
+
+/*DigitalClocl*/
+
+body{
+  margin: 0;
+  background-image: url(assets/rose.jpeg);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-attachment: fixed;
+  display: flex;
+  justify-content: center;
+  min-height: 100vh;
+  align-items: center;
+}
+
+.clock{
+  font-size: 6rem;
+  font-weight: bold;
+  font-family: Arial, Helvetica, sans-serif;
+  color: white;
+  text-align: center;
+  text-shadow: 4px 4px 4px rgba(0, 0, 0, 0.664);
+}
+
+.clock-container{
+  backdrop-filter: blur(5px);
+}
