@@ -24,6 +24,11 @@ import ArrayObject from "./ArrayObject";
 import ToDoList from "./ToDoList";
 import MyComponent from "./MyComponent";
 import DigitalClock from "./DigitalClock";
+import ComposantA from "./fichier/CompoosantA";
+import ComposantB from "./fichier/CompoosantB";
+import ComposantC from "./fichier/CompoosantC";
+import ComposantD from "./fichier/CompoosantD";
+import UseRefComponent from "./UseRefComponent";
 
 /* Portail Étudiants 
 import Xeader from "./Mini/Xeader";
@@ -39,13 +44,16 @@ function App() {
 
   return (
     <>
-
-      <DigitalClock/>
-     
-     <MyComponent/>
+      <ComposantA />
+    <br />
+    <UseRefComponent />
+      
 
     
      {/* 
+     <DigitalClock/>
+     
+     <MyComponent/>
      <Formulaire />
     <InputForm />
 
